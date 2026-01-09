@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <header class="text-white flex container mx-auto justify-between items-center p-8 bg-black">
+        <img src="./img/pizzashop.png" alt="">
+        <nav>
+            <ul class="flex gap-5 font-bold">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+        <button class="w-[143px] h-[30px] rounded-[20px] bg-[#FE9C1C] ">Log in</button>
+    </header>
+
+    <section class="text-white flex container mx-auto justify-between items-center p-8 bg-black">
+      <div> <h1 class="text-4xl font-bold">The Fastest <br> Pizza Delivery</h1>
+        <p>We will deliver juicy pizza for your family in 30 minutes <br>, if the courier is late - pizza is free!</p>
+        <p>Cooking process:</p>
+        <img class="w-[272px] h-[193px]" src="./img/shourav-sheikh-a66sGfOnnqQ-unsplash 1.png" alt="">
+        <div>
+            <button class="bg-[#FF6939] w-[170px] h-[42px] rounded-[30px]">To order</button>
+            <button class="bg-inherit border-2 border-[#FF6939] w-[170px] h-[42px] rounded-[30px] mr-8">Pizza menu</button>
+        </div>
+        </div> 
+
+        <div>
+           <img class="w-[456px] h-[683px]" src="./img/pitsa.png" alt=""> 
+        </div>
+    </section>
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pizzashop</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { background:#0f0f0f; }
+  </style>
+</head>
+<body class="text-white font-sans">
+
+<!-- ABOUT -->
+<section class="max-w-7xl px-6 py-20 grid md:grid-cols-2 gap-10 items-center container mx-auto p-8">
+  <div>
+    <h2 class="text-4xl font-bold mb-6">About us</h2>
+    <p class="text-gray-400 mb-6">
+      In just a couple of years, we have opened 6 outlets in different cities.
+      In the future we plan to develop the network.
+    </p>
+    <div class="flex gap-4">
+      <img class="w-200" src="./img/Group 60.png">
+
+    </div>
+  </div>
+  <img class="rounded-xl w-300" src="./img/top-view-pepperoni-pizza-with-mushroom-sausages-bell-pepper-olive-corn-black-wooden 1 (1).png">
+</section>
+
+<!-- MENU -->
+<section class="max-w-7xl mx-auto px-6 py-20 container p-8 mx-auto">
+  <h2 class="text-4xl font-bold text-center mb-10">Menu</h2>
+
+  <div class="grid md:grid-cols-4 gap-6">
+    <!-- CARD -->
+    <div class="bg-[#151515] rounded-xl p-5 text-center">
+      <img class="mx-auto mb-4 w-32" src="./img/1617249653_40-p-pitstsa-na-belom-fone-krasivo-51 1.png">
+      <h3 class="font-semibold">Italian</h3>
+      <p class="text-gray-400 text-sm mb-3">Cheese, tomato, meat</p>
+      <p class="text-xl font-bold mb-4">8.35 $</p>
+      <button class="bg-orange-500 px-5 py-2 rounded-full">Order Now</button>
+    </div>
+
+    <div class="bg-[#151515] rounded-xl p-5 text-center">
+      <img class="mx-auto mb-4 w-32" src="./img/Venecia.png">
+      <h3 class="font-semibold">Venecia</h3>
+      <p class="text-gray-400 text-sm mb-3">Cheese, olives</p>
+      <p class="text-xl font-bold mb-4">7.35 $</p>
+      <button class="bg-orange-500 px-5 py-2 rounded-full">Order Now</button>
+    </div>
+
+    <div class="bg-[#151515] rounded-xl p-5 text-center">
+      <img class="mx-auto mb-4 w-32" src="./img/Meat.png">
+      <h3 class="font-semibold">Meat</h3>
+      <p class="text-gray-400 text-sm mb-3">Meat mix</p>
+      <p class="text-xl font-bold mb-4">9.35 $</p>
+      <button class="bg-orange-500 px-5 py-2 rounded-full">Order Now</button>
+    </div>
+
+    <div class="bg-[#151515] rounded-xl p-5 text-center">
+      <img class="mx-auto mb-4 w-32" src="./img/Cheese.png">
+      <h3 class="font-semibold">Cheese</h3>
+      <p class="text-gray-400 text-sm mb-3">4 cheese</p>
+      <p class="text-xl font-bold mb-4">8.35 $</p>
+      <button class="bg-orange-500 px-5 py-2 rounded-full">Order Now</button>
+    </div>
+  </div>
+</section>
+
+<!-- MOST POPULAR -->
+<section class="relative py-20">
+  <img class="absolute inset-0 w-full h-full object-cover opacity-30"
+       src="./img/top-view-pepperoni-pizza-with-mushroom-sausages-bell-pepper-olive-corn-black-wooden 1 (1).png">
+  <div class="relative max-w-7xl mx-auto px-6">
+    <h2 class="text-4xl font-bold text-center mb-12">MOST POPULAR PIZZA</h2>
+
+    <div class="grid md:grid-cols-4 gap-6">
+      <div class="bg-[#151515] rounded-xl p-5 text-center">
+        <img class="mx-auto mb-4 w-32" src="./img/Meat.png">
+        <h3>Argentina</h3>
+        <p class="text-orange-400 font-bold mt-2">7.35 $</p>
+      </div>
+      <div class="bg-[#151515] rounded-xl p-5 text-center">
+        <img class="mx-auto mb-4 w-32" src="./img/1617249653_40-p-pitstsa-na-belom-fone-krasivo-51 1.png">
+        <h3>Gribnaya</h3>
+        <p class="text-orange-400 font-bold mt-2">6.35 $</p>
+      </div>
+      <div class="bg-[#151515] rounded-xl p-5 text-center">
+        <img class="mx-auto mb-4 w-32" src="./img/Cheese.png">
+        <h3>Tomato</h3>
+        <p class="text-orange-400 font-bold mt-2">7.35 $</p>
+      </div>
+      <div class="bg-[#151515] rounded-xl p-5 text-center">
+        <img class="mx-auto mb-4 w-32" src="./img/Venecia.png">
+        <h3>Italian x2</h3>
+        <p class="text-orange-400 font-bold mt-2">8.35 $</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
+</body>
+</html>
